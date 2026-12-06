@@ -60,5 +60,8 @@
   },
   "digest": {
     "max_items": 15
+  },
+  "webhook": {
+    "enabled": true
   }
 }
